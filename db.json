@@ -1,0 +1,23 @@
+{
+  "foods": [
+    {
+      "id": 1,
+      "name": "Pizza",
+      "price": 120000,
+      "category": "Fast Food"
+    },
+    {
+      "id": 2,
+      "name": "Sushi",
+      "price": 150000,
+      "category": "Japanese"
+    },
+    {
+      "name": "Lòng se điếu",
+      "price": 2000000,
+      "category": "Vietnamese",
+      "id": 3
+    }
+  ],
+  "users": []
+}
